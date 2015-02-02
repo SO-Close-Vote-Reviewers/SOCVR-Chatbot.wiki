@@ -4,7 +4,7 @@ Want to run the bot on your own system? This page will tell you most of what you
 
 * .net 4.5 framework installed
 * Visual Studio 2012 or higher (optional but encouraged)
-* Microsoft Sql Server 2008 or higher. This can be on a separate computer.
+* Microsoft Sql Server 2008 or higher. This can be on a separate computer but needs to be accessible through the network.
 
 ##Config files##
 Before you can run or compile the software you need to ensure you create 2 files: `settings.txt` and `connection-strings.config`. There are examples of these files in the `CVChatbot.UI` folder.
