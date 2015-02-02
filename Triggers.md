@@ -1,5 +1,3 @@
-This page talks about what the triggers are
-
 # What is a trigger?
 A trigger is an action the bot will take when it receives a chat message that is not directed to the chatbot (so it's not a reply to the chatbot and does not "mention" the chatbot).
 
