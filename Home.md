@@ -1,6 +1,3 @@
 Welcome to the SOCVR-Chatbot wiki!
 
-Quick Links:
- - Commands
- - Installation 
- - Using the bot
+See the links to the right to get around.
