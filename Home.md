@@ -18,15 +18,15 @@ You can also ask the bot for the current tag to filter on (to make sure your clo
 
 When you hit an audit and pass it (or fail) post a message with the real tag of the question, for example,
 
-    @Closey passed Haskell audit
+    passed Haskell audit
 
 When you have finished reviewing a particular tag, copy the "There are no items for you to review, matching the filter [...]" message and post it in the room:
 
-    @Closey There are no items for you to review, matching the filter "off-topic, unclear what you're asking, too broad, primarily opinion-based; [web-applications]"
+    There are no items for you to review, matching the filter "off-topic, unclear what you're asking, too broad, primarily opinion-based; [web-applications]"
 
 After using all your votes or reviews, paste the final message to trigger the bot to end your review session. (Doing so enables the bot to calculate you average speed.)
 
-    @Closey Thank you for reviewing 40 close votes today; come back in 5 hours to continue reviewing
+    Thank you for reviewing 40 close votes today; come back in 5 hours to continue reviewing
 
 The bot will then respond with:  
 > Thanks for reviewing! To see more information use the command last session stats. 
