@@ -2,8 +2,7 @@
 
 Commands are given as messages "mentioning" the chatbot.
 
-    @chatbot audit stats
-
+    @chatbot status
 Most commands allow some sort of English flexibility, but don't press your luck.
 
 # Command Listings
