@@ -22,7 +22,7 @@ When you hit an audit and pass it (or fail) post a message with the real tag of 
 
 When you have finished reviewing a particular tag, copy the "There are no items for you to review, matching the filter [...]" message and post it in the room:
 
-   @Closey There are no items for you to review, matching the filter "off-topic, unclear what you're asking, too broad, primarily opinion-based; [web-applications]"
+    @Closey There are no items for you to review, matching the filter "off-topic, unclear what you're asking, too broad, primarily opinion-based; [web-applications]"
 
 After using all your votes or reviews, paste the final message to trigger the bot to end your review session. (Doing so enables the bot to calculate you average speed.)
 
@@ -33,7 +33,7 @@ The bot will then respond with:
 
 After that you can issue the command,
 
-    @Close last session stats
+    @Closey last session stats
 
 To have the bot print your average reviewing speed:
 > Your last completed review session ended 8 seconds ago and lasted 30 minutes and 40 seconds. You reviewed 40 items, averaging a review every 46 seconds.
