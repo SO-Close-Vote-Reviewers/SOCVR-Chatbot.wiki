@@ -2,10 +2,10 @@ Welcome to the SOCVR-Chatbot wiki!
 
 See the links to the right to get around.
 
-The bot aides the reviewers of the close vote room in performing their daily task of spending 40 close votes. As a registered user the bot will accept your starting command (among [others](wiki/Commands)) and the messages you post for audits you passed or when you are finished, the so called [triggers](wiki/triggers).
+The bot aides the reviewers of the close vote room in performing their daily task of spending 40 close votes. As a registered user the bot will accept your starting command (among [others](wiki/User Commands)) and the messages you post for audits you passed or when you are finished, the so called [triggers](wiki/triggers).
 
 ##initial workflow
-If you want to get started with the bot make sure you request to be registered first. Ping one of the room owners to get your account added. After that you can use the [registered commands](wiki/commands)
+If you want to get started with the bot make sure you request to be registered first. Ping one of the room owners to get your account added. After that you can use the [registered commands](wiki/User Commands)
 
 ##daily workflow
 Tell the bot you start doing your daily votes by issuing the command
