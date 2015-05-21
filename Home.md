@@ -35,7 +35,7 @@ after that you can issue the command
 to have the bot tell your averages:
 > Your last completed review session ended 8 seconds ago and lasted 30 minutes and 40 seconds. You reviewed 40 items, averaging a review every 46 seconds.
 
-That is basically it. Doing so will give data so the other commands like `completed tags` and `audit stats` make sense.
+That is basically it. Doing so will store enough data so the other commands like `completed tags` and `audit stats` make sense.
 
 Happy reviewing! 
 
