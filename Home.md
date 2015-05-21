@@ -40,7 +40,4 @@ That is basically it. Doing so will give data so the other commands like `comple
 Happy reviewing! 
 
 
-
-> Your last completed review session ended 8 seconds ago and lasted 30 minutes and 40 seconds. You reviewed 40 items, averaging a review every 46 seconds.
-
  
