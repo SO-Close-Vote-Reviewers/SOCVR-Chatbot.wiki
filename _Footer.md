@@ -1,1 +1,1 @@
-<sup>*Hand crafted by the [SOCVR](https://github.com/SO-Close-Vote-Reviewers) Team. © 2015*</sup>
+<sup>*© 2015, hand crafted by the [SOCVR](https://github.com/SO-Close-Vote-Reviewers) Team.*</sup>
