@@ -23,7 +23,7 @@ These are commands only tracked people can run. (to become a tracked user ping o
 
 ### Daily flow commands
  - **`current tag`** - Get the tag that has the most amount of manageable close queue items from the SEDE query.
- - **`starting`** - Informs the chatbot that you are starting a new review session.
+ - **`starting`** - Informs the chatbot that you are starting a new review session (*obsolete in branch [`socvr.net-update`][beta branch]*).
  - **`last session stats`** - Shows stats about your last review session.
 
 ### Tags commands
@@ -35,7 +35,7 @@ These are commands only tracked people can run. (to become a tracked user ping o
 
 ### Session commands
  - **`current session`** - Tells if the user has an open session or not, and when it started.
- - **`end session`** - If a user has an open review session this command will force end that session.
+ - **`end session`** - If a user has an open review session this command will forcefully end that session.
  - **`last session edit count <new count>`** - Edits the number of reviewed items in your last review session.
 
 ### Misc. commands
@@ -48,3 +48,5 @@ Only people with the highest level of permissions can run these commands. By-des
 
  - **`(add | track) user <chat id>`** - Adds the user to the registered users list.
  - **`stop bot`** - The bot will leave the chat room and quit the running application.
+
+ [beta branch]: https://github.com/SO-Close-Vote-Reviewers/SOCVR-Chatbot/tree/socvr.net-update
