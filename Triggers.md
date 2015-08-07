@@ -9,7 +9,7 @@ Only registered users may activate triggers.
 Passing an audit (*obsolete in branch [socvr.net-update][beta branch]*):
 > passed c++ audit
 
-Empting a filter:
+Emptying a filter:
 > There are no items for you to review, matching the filter "off-topic, unclear what you're asking, too broad, primarily opinion-based; [web-applications]"
 
 Running out of close votes:
