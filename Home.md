@@ -4,7 +4,7 @@ See the links on the right to get around.
 
 ------
 
-The bot aides the reviewers of the [close vote room](http://chat.stackoverflow.com/rooms/41570) in performing their daily task of spending 40 close votes. As a registered user the bot will accept your "`starting`" command (among [others](wiki/User Commands)) and listen for any messages you post when you pass/fail an audit, in addition to when you have finished reviewing (the so called "[triggers](wiki/triggers)").
+The bot aides the reviewers of the [close vote room](http://chat.stackoverflow.com/rooms/41570) in performing their daily task of spending 40 close vote reviews. As a registered user the bot will accept your "`starting`" command (among [others](wiki/User Commands)) and listen for any messages you post when you pass/fail an audit, in addition to when you have finished reviewing (the so called "[triggers](wiki/triggers)").
 
 ##Initial workflow
 If you want to get started with the bot make sure you request to be registered first. Ping one of the [room owners](http://chat.stackoverflow.com/rooms/info/41570?tab=access) to get your account added. After that you can use the [registered commands](wiki/User Commands).
