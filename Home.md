@@ -1,44 +1,28 @@
 ### Welcome to the SOCVR-Chatbot wiki!
 
-See the links on the right to get around.
-
 ------
 
-The bot aides the reviewers of the [close vote room](http://chat.stackoverflow.com/rooms/41570) in performing their daily task of spending 40 close vote reviews. As a registered user the bot will accept your "`starting`" command (among [others](wiki/User Commands)) and listen for any messages you post when you pass/fail an audit, in addition to when you have finished reviewing (the so called "[triggers](wiki/triggers)").
+The bot aides the reviewers of the [So close vote reviewers room](http://chat.stackoverflow.com/rooms/41570) in performing their daily task of spending 40 close vote reviews. As a user in the "Reviewers" permission group, the bot will automatically notice when you: start reviewing, pass an audit, finish reviewing, etc. and listen for any [commands](wiki/User Commands).
 
-##Initial workflow
-If you want to get started with the bot make sure you request to be registered first. Ping one of the [room owners](http://chat.stackoverflow.com/rooms/info/41570?tab=access) to get your account added. After that you can use the [registered commands](wiki/User Commands).
+##Getting started
+If you want to get started with the bot make sure you request access to the "Reviewers" permission group, by running this command: `@botUserName request permission to reviewers`. After your request has been accepted you can use the [reviewer commands](wiki/User Commands).
 
 ##Daily workflow
-Tell the bot when you start doing your daily CV reviewing by issuing the following command,
+The bot will automatically notice when you start reviewing (if you have opted-in to tracking). You can also ask the bot for the current tag(s) to filter on (to make sure your close votes count). Additionally, keep your eye on the starboard for additional, out-of-band requests.
 
-    @Closey starting
+When you hit an audit and pass it the bot will post a message with a tag of the question, for example,
 
-You can also ask the bot for the current tag to filter on (to make sure your close votes count). Additionally, keep your eye on the starboard for additional, out-of-band requests.
-
-When you hit an audit and pass it (or fail) post a message with the real tag of the question, for example,
-
-    passed Haskell audit
+> Rene passed an `[android]` [audit](http://stackoverflow.com/review/close/11024572)!
 
 When you have finished reviewing a particular tag, copy the "There are no items for you to review, matching the filter [...]" message and post it in the room:
 
     There are no items for you to review, matching the filter "off-topic, unclear what you're asking, too broad, primarily opinion-based; [web-applications]"
 
-After using all your votes or reviews, paste the final message to trigger the bot to end your review session. (Doing so enables the bot to calculate you average speed.)
+After using all your reviews, the bot will post another message with your review session stats.
 
-    Thank you for reviewing 40 close votes today; come back in 5 hours to continue reviewing
+> You've reviewed 40 posts today (2 of which were audits), thanks! The time between your first and last review today was 29 minutes, averaging to a review every 44 seconds.
 
-The bot will then respond with:  
-> Thanks for reviewing! To see more information use the command last session stats. 
-
-After that you can issue the command,
-
-    @Closey last session stats
-
-To have the bot print your average reviewing speed:
-> Your last completed review session ended 8 seconds ago and lasted 30 minutes and 40 seconds. You reviewed 40 items, averaging a review every 46 seconds.
-
-That is basically it. Doing so will store enough data so the other commands like `completed tags` and `audit stats` make sense.
+That is basically it. Doing so will store enough data so the other commands like `audit stats` make sense.
 
 Happy reviewing! 
 
