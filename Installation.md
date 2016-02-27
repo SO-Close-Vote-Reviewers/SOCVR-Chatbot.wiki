@@ -1,16 +1,34 @@
 Want to run the bot on your own system? This page will tell you most of what you need to know.
 
-##What you need##
+##Windows##
 
-* .net 4.5 framework installed
+You'll need:
+
+* .net 4.5 framework installed or mono 2.1
 * Visual Studio 2012 or higher (optional but encouraged)
-* Microsoft Sql Server 2008 or higher. This can be on a separate computer but needs to be accessible through the network.
+* Postgresql. This can be on a separate computer but needs to be accessible through the network.
 
-##Config files##
-Before you can run or compile the software you need to ensure you create the `settings.txt` file. There is an example of this file in the `CVChatbot.Console` folder.
+##Configuration##
 
-If you are running the project in Visual Studio then create these files in the `CVChatbot.Console` folder. VS will automatically include them in the project (though it will be ignored in git) and copied to the bin directory when you compile.
+Depending on how you are running the program the method for setting configuration
 
-If you are not running VS and have pre-compiled binaries then create the files in the same folder as the exe.
+###Environment Variables###
+The first place the program will look for values are 
 
-The settings file has a `-sample` file to get you started. Copy the sample file, rename, and modify the values as needed.
+1. Read the `settings-sample.json` file.
+1. Set environment variables with the same names as the key values in the json file.
+
+###Json File###
+
+1. Copy the `settings-sample.json` file into the same directory as the exe. Call it `settings.json`.
+2. Customize the values as needed.
+
+##Docker##
+This program can be ran in docker. This is by far the easiest method of running the program. You don't need to worry about installing dependencies or setting up Posgresql - all of that will be done for you in an isolated environment.
+
+Follow these steps to get it running:
+
+1. Make sure you have `docker` and `docker compose` installed.
+2. From the root of the repository run `./build.sh`. This runs `docker build -t socvr/chatbot .`. You can change the name of the image that will be built by swapping out `socvr/chatbot`.
+3. Make a copy of the `docker-compose.yml.example` file and remove the `.example` from the end. Edit and customize the settings within to your liking. If you changed the name of the image in the previous step, update the value in this file as well.
+4. Run `docker-compose up -d` to create and start the containers.
