@@ -5,7 +5,7 @@
 The bot aides the reviewers of the [So close vote reviewers room](http://chat.stackoverflow.com/rooms/41570) in performing their daily task of spending 40 close vote reviews. As a user in the "Reviewers" permission group, the bot will automatically notice when you: start reviewing, pass an audit, finish reviewing, etc. and listen for any [commands](wiki/User Commands).
 
 ##Getting started
-If you want to get started with the bot make sure you request access to the "Reviewers" permission group, by running this command: `@botUserName request permission to reviewers`. After your request has been accepted you can use the [reviewer commands](wiki/User Commands).
+If you want to get started with the bot make sure you request access to the "Reviewers" permission group, by running this command: `@botUserName request permission to reviewers`. After your request has been accepted you can use the reviewer commands.
 
 ##Daily workflow
 The bot will automatically notice when you start reviewing (if you have opted-in to tracking). You can also ask the bot for the current tag(s) to filter on (to make sure your close votes count). Additionally, keep your eye on the starboard for additional, out-of-band requests.
