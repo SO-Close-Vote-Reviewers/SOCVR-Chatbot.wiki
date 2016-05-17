@@ -4,7 +4,7 @@ Want to run the bot on your own system? This page will tell you most of what you
 
 You'll need:
 
-* .net 4.5 framework installed or mono 2.1
+* .NET 4.5 framework installed or Mono 2.1
 * Visual Studio 2012 or higher (optional but encouraged)
 * Postgresql. This can be on a separate computer but needs to be accessible through the network.
 
