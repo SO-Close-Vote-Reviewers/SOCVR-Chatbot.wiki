@@ -2,7 +2,7 @@
 
 ------
 
-The bot aides the reviewers of the [SO Close Vote Reviewers room](http://chat.stackoverflow.com/rooms/41570) in performing their daily task of spending 40 close vote reviews. As a user in the "Reviewers" permission group, the bot will automatically notice when you: start reviewing, pass an audit, finish reviewing, etc. and listen for any commands.
+The bot aides the reviewers of the [SO Close Vote Reviewers room](http://chat.stackoverflow.com/rooms/41570) in performing their daily task of spending 40 close vote reviews. As a user in the "Reviewer" permission group, the bot will automatically notice when you: start reviewing, pass an audit, finish reviewing, etc. and listen for any commands.
 
 ##Getting started
 If you want to get started with the bot make sure you request access to the "Reviewer" permission group, by running this command: `@botUserName request permission to reviewer`. After your request has been accepted you can use the reviewer commands.
