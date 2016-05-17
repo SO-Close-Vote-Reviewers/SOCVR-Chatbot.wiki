@@ -2,10 +2,10 @@
 
 ------
 
-The bot aides the reviewers of the [So close vote reviewers room](http://chat.stackoverflow.com/rooms/41570) in performing their daily task of spending 40 close vote reviews. As a user in the "Reviewers" permission group, the bot will automatically notice when you: start reviewing, pass an audit, finish reviewing, etc. and listen for any commands.
+The bot aides the reviewers of the [SO Close Vote Reviewers room](http://chat.stackoverflow.com/rooms/41570) in performing their daily task of spending 40 close vote reviews. As a user in the "Reviewers" permission group, the bot will automatically notice when you: start reviewing, pass an audit, finish reviewing, etc. and listen for any commands.
 
 ##Getting started
-If you want to get started with the bot make sure you request access to the "Reviewers" permission group, by running this command: `@botUserName request permission to reviewers`. After your request has been accepted you can use the reviewer commands.
+If you want to get started with the bot make sure you request access to the "Reviewer" permission group, by running this command: `@botUserName request permission to reviewer`. After your request has been accepted you can use the reviewer commands.
 
 ##Daily workflow
 The bot will automatically notice when you start reviewing (if you have opted-in to tracking). You can also ask the bot for the current tag(s) to filter on (to make sure your close votes count). Additionally, keep your eye on the starboard for additional, out-of-band requests.
@@ -18,11 +18,11 @@ When you have finished reviewing a particular tag, copy the "There are no items 
 
     There are no items for you to review, matching the filter "off-topic, unclear what you're asking, too broad, primarily opinion-based; [web-applications]"
 
-After using all your reviews, the bot will post another message with your review session stats.
+After using all your reviews, the bot will post another message with your review stats for the day (UTC).
 
 > You've reviewed 40 posts today (2 of which were audits), thanks! The time between your first and last review today was 29 minutes, averaging to a review every 44 seconds.
 
-That is basically it. Doing so will store enough data so the other commands like `audit stats` make sense.
+That is basically it. Doing so will store enough data so the other commands like `my audit stats` make sense.
 
 Happy reviewing! 
 
